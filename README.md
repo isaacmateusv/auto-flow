@@ -133,6 +133,15 @@ A pasta **docs** conterá toda a documentação do projeto, incluindo:
 
 ---
 
+## 🎨 Protótipo (Figma)
+
+O layout da aplicação foi planejado e prototipado no Figma antes do desenvolvimento, seguindo conceitos de UX/UI para sistemas de gestão.
+
+🔗 **Visualizar protótipo:**
+https://www.figma.com/make/dX5W5VyWaGkft9CRyT40ws/AutoFlow-Web-App-Design?fullscreen=1&t=KFeeNA8mHv5FJPhb-1&code-node-id=0-6
+
+---
+
 ## 📌 Metodologia
 
 O desenvolvimento seguirá um fluxo semelhante ao utilizado em equipes de desenvolvimento de software.
